@@ -1,0 +1,11 @@
+map,side,site,title,img,desc
+Ascent,Attack,A包点,A大高位探测鬼手,images/ascent-attack-a1.jpg,站在A大前厅箱子角，准星对准天花板檐角，跳投。
+Ascent,Attack,B包点,B大厅清包点眼,images/ascent-attack-b1.jpg,贴紧B大厅左侧墙壁，瞄准墙上电线交界处，走投。
+Ascent,Defense,B大厅,B大厅回防探测,images/ascent-defense-b1.jpg,站在B包点后方玻璃框，瞄准屋檐角，跳投。
+Bind,Attack,A大,A大清角鬼手,images/bind-attack-a1.jpg,站在A大箱子靠角，准星对准墙上电线交界处，直接投掷。
+Bind,Attack,B包点,B小清暗道鬼手,images/bind-attack-b1.jpg,贴墙对着管道口高处，走投抛出。
+Bind,Defense,A大,A小防守反查眼,images/bind-defense-a1.jpg,站在A包点电话亭后，瞄准塔楼尖顶，跳投。
+Haven,Attack,C长廊,C点长廊抓人眼,images/haven-attack-c1.jpg,贴紧C长墙壁，准星对准树叶顶部，走投。
+Haven,Defense,A大厅,A大前压探人,images/haven-defense-a1.jpg,站在A包点后方，瞄准A大门框上方，站投。
+Lotus,Attack,A包点,A大树房清角,images/lotus-attack-a1.jpg,贴紧A大外墙，瞄准树枝交叉点，跑投。
+Split,Defense,A大厅,A重重回防探测,images/split-defense-a1.jpg,站在A包点高台，瞄准斜坡广告牌右上角，站投。
